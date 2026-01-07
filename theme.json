@@ -1,0 +1,17 @@
+{
+  "name": "mteng-style",
+  "version": "1.0.6",
+  "title": "Mteng Style Minimal",
+  "description": "Homepage hero per mteng27/home, list index (date+title), item page original/solazy style",
+  "author": "马腾",
+  "license": "MIT",
+  "templates": [
+    "home.j2",
+    "list.j2",
+    "item.j2",
+    "page.j2",
+    "lang.j2",
+    "tag.j2",
+    "author.j2"
+  ]
+}

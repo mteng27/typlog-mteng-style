@@ -1,0 +1,43 @@
+{% block title %}{{ site.name }}{% endblock %}
+{% block style %}
+<link rel="stylesheet" href="{{ static_url }}style.css">
+{% endblock %}
+{% block body %}
+<header class="site-header">
+  <nav class="nav">
+    {% if site.icon %}
+    <img class="site-icon" src="{{ site.icon.src|thumbnail('s') }}" alt="{{ site.name }}">
+    {% elif site.logo %}
+    <img class="site-icon" src="{{ site.logo.src|thumbnail('s') }}" alt="{{ site.name }}">
+    {% endif %}
+    <a href="/">Home</a>
+    <a href="/tags/Daily/">Daily</a>
+    <a href="/Article/">Article</a>
+    <a href="/about-me/">About me</a>
+    <a href="/feed/">RSS</a>
+  </nav>
+</header>
+<main class="container">
+  <section class="hero">
+    <div class="hero-card">
+      <h1 class="hero-title">{{ site.name }}</h1>
+      {% if site.summary %}
+      <p class="hero-quote">{{ site.summary }}</p>
+      {% endif %}
+      <div class="hero-meta">
+        {% if site.keywords %}<span>{{ site.keywords }}</span>{% endif %}
+      </div>
+      <nav class="hero-nav">
+        <a href="/">Home</a>
+        <a href="/tags/Daily/">Daily</a>
+        <a href="/Article/">Article</a>
+        <a href="/about-me/">About me</a>
+        <a href="/feed/">RSS</a>
+      </nav>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  {% include "_snippets/site_foot.j2" %}
+</footer>
+{% endblock %}
